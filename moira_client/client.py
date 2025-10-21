@@ -14,12 +14,14 @@ class ResponseStructureError(Exception):
 
 
 class InvalidJSONError(Exception):
+
     def __init__(self, content):
         """
 
         :param content: bytes response content
         """
         self.content = content
+        super().__init__("Invalid JSON response")
 
 
 class Client:

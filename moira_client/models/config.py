@@ -1,13 +1,14 @@
 from ..client import ResponseStructureError
 
 
-class WebContact:
-    def __init__(self, _type, label, validation=None, placeholder=None, _help=None):
-        self.type = _type
-        self.label = label
-        self.validation = validation
-        self.placeholder = placeholder
-        self.help = _help
+def __init__(self, _type, label, validation=None, placeholder=None,
+    _help=None):
+    """TODO: Implement this function"""
+    self.type = _type
+    self.label = label
+    self.validation = validation
+    self.placeholder = placeholder
+    self.help = _help
 
 
 class Config:
